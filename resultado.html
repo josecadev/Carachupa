@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cosmic Biology Hub</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#06f980",
+              "background-light": "#f5f8f7",
+              "background-dark": "#0f2319",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-gray-900 dark:text-white">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">Cosmic Biology Hub</h2>
+</div>
+<nav class="flex items-center gap-6 text-sm font-medium">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="inicio.html">Inicio</a>
+<a class="text-gray-900 dark:text-white font-semibold" href="explora.html">Estudios</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="resultado.html">Recursos</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="nosotros.html">Comunidad</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="conctacto.html">Acerca de</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 dark:text-gray-400">
+              search
+            </span>
+<input class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-background-light dark:bg-gray-800/50 py-2 pl-10 pr-4 text-sm focus:border-primary focus:ring-primary" placeholder="Search studies..." type="text"/>
+</div>
+<button class="flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-background-dark">
+            Solicitar acceso
+          </button>
+</div>
+</header>
+<main class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="space-y-10">
+<div class="space-y-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 dark:text-gray-400">
+                search
+              </span>
+<input class="w-full rounded-xl border-gray-200 dark:border-gray-700 bg-background-light dark:bg-gray-800/50 p-4 pl-12 text-base focus:border-primary focus:ring-primary" type="text" value="Estudios de la NASA"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+<span class="material-symbols-outlined"> close </span>
+</button>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<button class="flex items-center gap-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<span>Tema</span>
+<span class="material-symbols-outlined text-base">
+                  expand_more
+                </span>
+</button>
+<button class="flex items-center gap-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<span>Fecha</span>
+<span class="material-symbols-outlined text-base">
+                  expand_more
+                </span>
+</button>
+<button class="flex items-center gap-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<span>Autor</span>
+<span class="material-symbols-outlined text-base">
+                  expand_more
+                </span>
+</button>
+<button class="flex items-center gap-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<span>Tipo de estudio</span>
+<span class="material-symbols-outlined text-base">
+                  expand_more
+                </span>
+</button>
+</div>
+</div>
+<div class="space-y-8">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">
+              Resultados de la Búsqueda
+            </h2>
+<div class="grid grid-cols-1 gap-8">
+<div class="flex flex-col md:flex-row items-start gap-6 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/50">
+<div class="flex-1 space-y-2">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white hover:text-primary dark:hover:text-primary cursor-pointer">
+                    Efectos de la radiación cósmica en cultivos celulares
+                  </h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+                    Investigación sobre el impacto de la radiación espacial en
+                    el crecimiento y desarrollo de células vegetales.
+                  </p>
+</div>
+<img alt="Cosmic radiation effects on cell cultures" class="w-full md:w-48 h-32 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSqG-J2CcJL0KgVrQOz1V0l3OMKkw-7ExspFdQalQcD3noiw-oycsKL-G8VY9kzcANg2Tmc8XEmOA4yfzNKUWbSsus6hfrmfLdj4zH-CQw2FQGo-erMFAUIGvEXkppu-K5fLgEKo-vwM-cs7458fhsM0sX-BplSVc2Da4YXPB8CTVBa6dCK1XZRxf73idiq1WEheui5ECY75jx86TISWQ-RTFLVbNulC8iC4CINKcWUg9SJv_hEP9bN_Gzd0rTVRrcZOP1mnBFz0JS"/>
+</div>
+<div class="flex flex-col md:flex-row items-start gap-6 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/50">
+<div class="flex-1 space-y-2">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white hover:text-primary dark:hover:text-primary cursor-pointer">
+                    Adaptación de microorganismos a entornos de baja gravedad
+                  </h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+                    Estudio de cómo las bacterias y otros microorganismos se
+                    adaptan a las condiciones de microgravedad en el espacio.
+                  </p>
+</div>
+<img alt="Microorganisms adaptation to low gravity" class="w-full md:w-48 h-32 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTNQZtCkdiJG0Tvg7udD1Op2E64ThyXFnek9wTErSXXWjCL_J37FZb78khxtqlKFTkxhpQnrDSF2K5hTC1qhfcAK4UmYW-SZXpUr1cQLJqyT9Neex7c-pcwsspRA6Qdd7QAyD6QXhvNfbD0u_aDleUXDjHfU8w94O8aziI0lCacj6PoTB_fq7yftWndVvpp8oEUH6l-mV5hi5jcDvZjhp0jsLv33b9mwl4DGxvj3k-IDGU2zyBU3uIfwRDR-E0PyH_e6gZlZvq7Rdf"/>
+</div>
+<div class="flex flex-col md:flex-row items-start gap-6 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/50">
+<div class="flex-1 space-y-2">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white hover:text-primary dark:hover:text-primary cursor-pointer">
+                    Análisis de muestras biológicas recolectadas en misiones
+                    espaciales
+                  </h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+                    Investigación de muestras biológicas obtenidas durante
+                    misiones espaciales para comprender los efectos del espacio
+                    en los organismos.
+                  </p>
+</div>
+<img alt="Biological samples from space missions" class="w-full md:w-48 h-32 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA02xHe7H075__Q2xQS71Uj--FJZGKExA_lUvxYPxhkzIv2TpU2t8PT_CPAauEDxVLJ4vqwC9apl2z8jru4nNGMLocuvUiCQiZ7nuguhqfY9zDPeXFIyY2ScUQn013ZS6V333exc-qgjV6gCsZrloczJG0iCDntFWcNzlpNaczm4IIgMSe5YWbXPbG2A6T1TSXCJHwMynnXPyw21VI7O16Q2Z0C3BY870y9WiMF62jaFZF3ZjcRiiqLzka48uPWeDu3dkaPQClWOHL"/>
+</div>
+<div class="flex flex-col md:flex-row items-start gap-6 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/50">
+<div class="flex-1 space-y-2">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white hover:text-primary dark:hover:text-primary cursor-pointer">
+                    Desarrollo de sistemas de soporte vital para vuelos
+                    espaciales de larga duración
+                  </h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+                    Investigación sobre tecnologías para mantener la vida en
+                    entornos espaciales cerrados durante viajes prolongados.
+                  </p>
+</div>
+<img alt="Life support systems for long-duration spaceflights" class="w-full md:w-48 h-32 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd6jaQK5151y30uAokPNbOmWNAGODpRgJS3ooravdOnYl6CCp5EdpqOGQmiKkJXAoDRbVi_GjwHb_wq-n_bCeezZUCPUwYndI8TSN1GlqHbYdbd91yswGfhVyBLVNpesQR-J1D3ujWCiA9i4Rl0R472o_jhQUNblLvGSEFvgYK4kFRPoG4NULl6SP7WLJzC1azuGQ7hzYcjTppzjHa3hl9Fp0aUMYZBuEGEx1SEVbPu3y2hBlasnNwaLXEq2-z26TeOW1YkhPjU-QN"/>
+</div>
+<div class="flex flex-col md:flex-row items-start gap-6 rounded-xl p-6 bg-background-light dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700/50">
+<div class="flex-1 space-y-2">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white hover:text-primary dark:hover:text-primary cursor-pointer">
+                    Estudio de la influencia del ciclo día-noche en el espacio en organismos vivos
+                  </h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+                    Análisis de cómo la ausencia de un ciclo día-noche regular afecta a los ritmos biológicos en el espacio.
+                  </p>
+</div>
+<img alt="Day-night cycle influence in space" class="w-full md:w-48 h-32 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIrmyG_FCdhsti9WYSmFz2Vwayv5KoHUhqoqH-jumaduzkrlwe4Zv5AN6n9vbf9Ysgp0AkDit44gEuwWNaUGy02DEofpfh8MpDaF39FhQctVEBlfP9hIvPwzFNNxA_ks743lgTjjzVu3XR4U8hasxIeg1nQ33jUhn-NXiXQ1i6lxmwjYxyMFCFqNNnxH-cotmO8UocAbzZQ_51PW8WTZXxpfxj4_nDOqyj2x5mP-VOliI-D49QAquUyZcA0rgjdQkoYC3BXgJGmskh"/>
+</div>
+</div>
+<div class="flex items-center justify-center pt-8">
+<nav aria-label="Pagination" class="flex items-center gap-2">
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-800" href="#">
+<span class="sr-only">Previous</span>
+<span class="material-symbols-outlined"> chevron_left </span>
+</a>
+<a aria-current="page" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-background-dark text-sm font-bold" href="#">
+                  1
+                </a>
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="#">
+                  2
+                </a>
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="#">
+                  3
+                </a>
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="#">
+                  4
+                </a>
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="#">
+                  5
+                </a>
+<a class="inline-flex h-10 w-10 items-center justify-center rounded-full text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-800" href="#">
+<span class="sr-only">Next</span>
+<span class="material-symbols-outlined">
+                    chevron_right
+                  </span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

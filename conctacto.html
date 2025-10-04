@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cosmos Bio Contact</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#06f980",
+              "background-light": "#f5f8f7",
+              "background-dark": "#0f2319",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .form-input::placeholder {
+        color: #a0aec0;
+      }
+      .dark .form-input::placeholder {
+        color: #718096;
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-black/10 dark:border-white/10">
+<div class="container mx-auto flex items-center justify-between px-4 py-4">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-black dark:text-white" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2.5 6.5V17.5L12 22L21.5 17.5V6.5L12 2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M12 12L21.5 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M12 12V22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M12 12L2.5 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M17 4.5L7 9.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<h1 class="text-xl font-bold text-black dark:text-white">Cosmos Bio</h1>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-black/80 hover:text-black dark:text-white/80 dark:hover:text-white transition-colors" href="inicio.html">Home</a>
+<a class="text-sm font-medium text-black/80 hover:text-black dark:text-white/80 dark:hover:text-white transition-colors" href="resultado.html">Studies</a>
+<a class="text-sm font-medium text-black/80 hover:text-black dark:text-white/80 dark:hover:text-white transition-colors" href="nosotros.html">About</a>
+<a class="text-sm font-medium text-black/80 hover:text-black dark:text-white/80 dark:hover:text-white transition-colors" href="conctacto.html">Contact</a>
+</nav>
+<button class="bg-primary text-black font-bold text-sm px-6 py-2.5 rounded-lg hover:bg-primary/80 transition-colors">
+            Sign Up
+          </button>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4">
+<div class="w-full max-w-lg mx-auto">
+<div class="text-center mb-8">
+<h2 class="text-4xl font-bold text-black dark:text-white">Contact Us</h2>
+<p class="text-black/60 dark:text-white/60 mt-2">We'd love to hear from you. Let's get in touch.</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="sr-only" for="name">Your Name</label>
+<input class="form-input w-full bg-background-light dark:bg-background-dark border border-black/20 dark:border-white/20 text-black dark:text-white focus:ring-primary focus:border-primary rounded-lg p-4 transition-colors" id="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="email">Your Email</label>
+<input class="form-input w-full bg-background-light dark:bg-background-dark border border-black/20 dark:border-white/20 text-black dark:text-white focus:ring-primary focus:border-primary rounded-lg p-4 transition-colors" id="email" placeholder="Your Email" type="email"/>
+</div>
+<div>
+<label class="sr-only" for="message">Your Message</label>
+<textarea class="form-input w-full bg-background-light dark:bg-background-dark border border-black/20 dark:border-white/20 text-black dark:text-white focus:ring-primary focus:border-primary rounded-lg p-4 transition-colors resize-none" id="message" placeholder="Your Message" rows="5"></textarea>
+</div>
+<div class="text-center">
+<button class="w-full bg-primary text-black font-bold text-base px-8 py-3.5 rounded-lg hover:bg-primary/80 transition-colors" type="submit">
+                Send Message
+              </button>
+</div>
+</form>
+</div>
+</main>
+</div>
+
+
+</body></html>
